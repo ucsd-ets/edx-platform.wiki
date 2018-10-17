@@ -10,9 +10,11 @@ Run the following commands to create the project directory in your $HOME directo
 $ mkdir arbisoft
 $ cd arbisoft
 ```
-Create the project virtualenv
+Create the project virtualenv and activate it
 ```
 $ virtualenv -p python2 ucsd
+$ cd ucsd
+$ source bin/activate
 ```
 Create a dedicated folder for the project. It is recommended to place the project in the following folder such that it does not conflict with any other projects that you might currently have.
 ```
