@@ -2,7 +2,17 @@
 
 Our devstack is run on the hawthorn release of Open edX. It is divided into a number of Docker containers and they are managed using custom scripts and commands (courtesy of the edX team).
 
+## Prerequisites
+
+This project requires **Docker 17.06+ CE**.  We recommend Docker Stable, but
+Docker Edge should work as well.
+
+For downloading Docker 17.06+ CE you must follow this [link](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1)
+
+---
+
 To run the Open edX devstack on your local machine please follow the instructions.
+
 
 ## Creating a proper environment.
 Run the following commands to create the project directory in your $HOME directory.
@@ -54,12 +64,38 @@ Your branch is up to date with 'origin/master'.
 nothing to commit, working tree clean
 ```
 After we have properly configured the repositories. We shall pull the corresponding docker images and provision them.
+
+### Downloading Docker Images
+---
 ```
 $ make pull
 $ make dev.provision
 ```
 
-Most of these commands will consume significant time and will download a lot of stuff before running. Once all are complete, run the following command to start Open edX
+**Note:** Most of these commands will consume significant time and will download a lot of stuff before running. But if you want to save your time you can take the docker images from our temp folder named as `UCSD`. For doing this you must follow section `Load Docker Images` and skip this section `Downloading Docker Images`.
+
+### Load Docker Images (Optional)
+---
+>Follow this step if and only if you want to take images from temp folder and if you haven't follow the above section `Downloading Docker Images`
+
+>Go to the arbisoft temp folder by mounting `smb://172.16.10.6/temp/` as a network folder in your ubuntu after mounting succesfully go to the `UCSD` folder here you will find 9 different images files in `.tar` format just copy these files into your system.
+
+>Once you successfully copied these files go to the folder where your copied this files and run the following command:
+
+```
+$ docker load < image1.tar
+```
+
+>Run this command for all of the images one by one.
+> After loading the images succesfully run the following commands:
+```
+$ make pull
+$ make dev.provision
+```
+---
+
+
+Once all are complete, run the following command to start Open edX
 
 ```
 $ make dev.up
