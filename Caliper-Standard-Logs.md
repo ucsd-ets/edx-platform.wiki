@@ -15,7 +15,7 @@ A standard to define rules, relationships and interaction of learning activities
 ### Proposed Design Flow
 The following diagram describes the purposed design flow of [Pull Request](https://github.com/ucsd-ets/edx-platform/pull/2)
 
-<img src="http://drive.google.com/uc?export=view&id=1DmFwRSTqcMCOgkVuHnVNqe00jqr6KLZh" alt="Event Flow" />
+<img src="http://drive.google.com/uc?export=view&id=1H6M3Dpa3zZMct_pWS7NQIdFQiW51xzPc" alt="Event Flow" />
 
 ##### Reference 
 
