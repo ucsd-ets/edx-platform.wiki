@@ -1,7 +1,15 @@
 # Installation
 For installation purposes, follow [dev setup](https://github.com/ucsd-ets/edx-platform/wiki/Dev-Setup).
 
-* Add `private.py` in `lms/envs/private.py`
+* Add `private.py` in `lms/envs/private.py` and `lms/envs/private.py`. Add following content to `private.py`:
+
+```
+from .common import EVENT_TRACKING_BACKENDS
+EVENT_TRACKING_BACKENDS['tracking_logs']['OPTIONS']['processors'].append(
+    {'ENGINE': 'openedx.features.caliper_tracking.processor.CaliperProcessor'}
+)
+```
+
 * Add your specific settings in above file.
 
 # Branching
