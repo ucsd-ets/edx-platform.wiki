@@ -1,6 +1,9 @@
 # Installation
 For installation purposes, follow [dev setup](https://github.com/ucsd-ets/edx-platform/wiki/Dev-Setup).
 
+* Add `private.py` in `lms/envs/private.py`
+* Add your specific settings in above file.
+
 # Branching
 For each task create separate branch. Use following naming convention for your branches.
 * `<yourname>/<task_id>/<short_description_of_branch>`
@@ -15,5 +18,11 @@ Try to add a self explanatory commit message. e.g `add transformer for bookmark 
 * Ask for review.
 * Squash and rebase your branch before merging.
 
+# Specific to Event Transformers
+* add related file if does not exists at `openedx/features/caliper_tracking/transformers/<events_type>_transformers.py`
+* add related method in above file
+* add mapping of your event method in `openedx/features/caliper_tracking/caliper_config.py`
+
+  
 # Note
 Never commit in a `master` branch.
