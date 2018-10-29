@@ -1,7 +1,7 @@
 # Installation
 For installation purposes, follow [dev setup](https://github.com/ucsd-ets/edx-platform/wiki/Dev-Setup).
 
-* Add `private.py` in `lms/envs/private.py` and `lms/envs/private.py`. Add following content to `private.py`:
+* Add `private.py` in `lms/envs/private.py` and `cms/envs/private.py`. Add following content to `private.py`:
 
 ```
 from .common import EVENT_TRACKING_BACKENDS
