@@ -25,6 +25,7 @@ Try to add a self explanatory commit message. e.g `add transformer for bookmark 
 * Link Trello card in the description of the PR.
 * Ask for review.
 * Squash and rebase your branch before merging.
+* Delete your branch from Github after merging.
 
 # Specific to Event Transformers
 * add related file if does not exists at `openedx/features/caliper_tracking/transformers/<events_type>_transformers.py`
