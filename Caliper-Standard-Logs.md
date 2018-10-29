@@ -17,6 +17,12 @@ The following diagram describes the purposed design flow of [Pull Request](https
 
 <img src="http://drive.google.com/uc?export=view&id=1H6M3Dpa3zZMct_pWS7NQIdFQiW51xzPc" alt="Event Flow" />
 
+
+- **Processed Event:** Event transformed by edX processors.
+- **Caliper Specific Processor:** Processor to map event to specific caliper transformer function.
+- **Base Caliper Transformer:** Transformer to implement generic `Caliper` standards.
+- **Transformer A, B, C...** Event specific caliper transformer function.
+
 ##### Reference 
 
 - https://www.imsglobal.org/sites/default/files/caliper/v1p1/caliper-spec-v1p1/caliper-spec-v1p1.html#dataSerialization
