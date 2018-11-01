@@ -32,6 +32,24 @@ Try to add a self explanatory commit message. e.g `add transformer for bookmark 
 * add related method in above file
 * add mapping of your event method in `openedx/features/caliper_tracking/caliper_config.py`
 
+# Docstring Convention:
+### Module level:
+```
+"""
+This module contains transformers for something.
+"""
+```
+### Function Level:
+```
+"""
+The server emits an specific event when this thing happens.
+
+:param current_event: default log from edx
+:param caliper_event: log containing both basic and default attribute
+:return: final created log
+"""
+```
+
   
 # Note
 Never commit in a `master` branch.
