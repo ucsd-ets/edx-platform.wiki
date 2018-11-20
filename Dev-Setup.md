@@ -46,7 +46,7 @@ $ make dev.clone
 ```
 Once all the repositories are cloned, navigate to `edx-platform` repo and set its remote to `ucsd-etc/edx-platform`
 ```
-$ cd arbisoft/ucsd/edx/edx-platform
+$ cd ~/arbisoft/ucsd/edx/edx-platform
 $ git remote set-url origin git@github.com:ucsd-ets/edx-platform.git
 $ git fetch origin
 $ git reset --hard origin/master
