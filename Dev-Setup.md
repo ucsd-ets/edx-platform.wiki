@@ -68,6 +68,7 @@ After we have properly configured the repositories. We shall pull the correspond
 ### Downloading Docker Images
 ---
 ```
+$ cd ../devstack
 $ make pull
 $ make dev.provision
 ```
@@ -87,7 +88,7 @@ $ docker load < image1.tar
 ```
 
 >Run this command for all of the images one by one.
-> After loading the images succesfully run the following commands:
+> After loading the images succesfully run the following commands in "devstack" directory:
 ```
 $ make pull
 $ make dev.provision
