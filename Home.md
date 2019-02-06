@@ -1,6 +1,9 @@
 # UCSD-ETS wiki home page
 This wiki contains the additional information about the following topics:
 
+* [Caliper app configuration](https://github.com/ucsd-ets/edx-platform/wiki/Caliper-App-Configuration)
+> Guides how to enable caliper_traking app in openedx
+
 * [Caliper standard logs](https://github.com/ucsd-ets/edx-platform/wiki/Caliper-Standard-Logs)
 > This document is about the normal flow of edx events. Besides this it also describes that what would be 
 > the flow of transformed events under caliper transformation.
