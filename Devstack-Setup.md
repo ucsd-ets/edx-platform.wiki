@@ -41,7 +41,7 @@ Navigate into the devstack folder and run the following commands
 ```
 $ cd devstack
 # checkout the "hawthorn-master" branch of devstack to avoid dependency issues.
-$ git checkout open-release/hawthorn-master
+$ git checkout open-release/hawthorn.master
 $ export OPENEDX_RELEASE=hawthorn.master
 $ make requirements
 $ make dev.clone
