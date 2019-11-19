@@ -1,6 +1,6 @@
 # 
 
-Our devstack is run on the hawthorn release of Open edX. It is divided into a number of Docker containers and they are managed using custom scripts and commands (courtesy of the edX team).
+Our devstack is run on the ironwood release of Open edX. It is divided into a number of Docker containers and they are managed using custom scripts and commands (courtesy of the edX team).
 
 ## Prerequisites
 
@@ -40,9 +40,9 @@ Navigate into the devstack folder and run the following commands
 
 ```
 $ cd devstack
-# checkout the "hawthorn-master" branch of devstack to avoid dependency issues.
-$ git checkout open-release/hawthorn.master
-$ export OPENEDX_RELEASE=hawthorn.master
+# checkout the "ironwood-master" branch of devstack to avoid dependency issues.
+$ git checkout open-release/ironwood.master
+$ export OPENEDX_RELEASE=ironwood.master
 $ make requirements
 $ make dev.clone
 ```
