@@ -59,15 +59,15 @@ $ make dev.clone
 Once all the repositories are cloned, navigate to `edx-platform` repo and set its remote to `ucsd-etc/edx-platform`
 ```
 $ cd ~/arbisoft/ucsd/edx/edx-platform
-$ git remote set-url origin git@github.com:ucsd-ets/edx-platform.git
+$ git remote set-url origin https://github.com/ucsd-ets/edx-platform.git
 $ git fetch origin
 $ git reset --hard open-release/ironwood.master
 ```
 Run the following commands and verify their output. It should match the one listed.
 ```
 $ git remote -v
-origin	git@github.com:ucsd-ets/edx-platform.git (fetch)
-origin	git@github.com:ucsd-ets/edx-platform.git (push)
+origin	https://github.com/ucsd-ets/edx-platform.git (fetch)
+origin	https://github.com/ucsd-ets/edx-platform.git (push)
 
 $ git status
 On branch open-release/ironwood.master
@@ -91,7 +91,7 @@ $ make dev.provision
 ---
 >Follow this step if and only if you want to take images from temp folder and if you haven't follow the above section `Downloading Docker Images`
 
->Go to the arbisoft temp folder by mounting `smb://172.16.10.6/temp/` as a network folder in your ubuntu after mounting succesfully go to the `UCSD` folder here you will find 9 different images files in `.tar` format just copy these files into your system.
+>Go to the arbisoft temp folder by mounting `smb://172.16.10.6/temp/` as a network folder in your ubuntu after mounting successfully go to the `UCSD` folder here you will find 9 different images files in `.tar` format just copy these files into your system.
 
 >Once you successfully copied these files go to the folder where your copied this files and run the following command:
 
@@ -117,3 +117,115 @@ And run the following to stop it.
 ```
 $ make stop
 ```
+
+**Note:**
+Now each time you want to run `edx` locally just run the following commands
+
+```
+$ export OPENEDX_RELEASE=ironwood.master
+$ make dev.up
+```
+
+If you want to get rid of `export OPENEDX_RELEASE=ironwood.master` command, you can just add it in `.bashrc`
+```
+$ sudo echo 'export OPENEDX_RELEASE=ironwood.master' >> ~/.bashrc
+$ source ~/.bashrc
+```
+Now you will have to run only `make dev.up` command.
+
+## Usernames and Passwords
+
+The provisioning script creates a Django superuser for every service.
+
+```
+
+    Email: edx@example.com
+    Username: edx
+    Password: edx
+```
+The LMS also includes demo accounts. The passwords for each of these accounts
+is ``edx``.
+
+<table>
+  <tr>
+    <th>Username</th>
+    <th>Email</th> 
+  </tr>
+  <tr>
+    <td>audit</td>
+    <td>audit@example.com</td>
+  </tr>
+  <tr>
+    <td>honor</td>
+    <td>honor@example.com</td>
+  </tr>
+  <tr>
+    <td>staff</td>
+    <td>staff@example.com</td>
+  </tr>
+  <tr>
+    <td>verified</td>
+    <td>verified@example.com</td>
+  </tr>
+</table>
+
+## Service URLs
+
+Each service is accessible at ``localhost`` on a specific port. The table below
+provides links to the homepage of each service. Since some services are not
+meant to be user-facing, the "homepage" may be the API root.
+
+<table>
+  <tr>
+    <th>Service</th>
+    <th>URL</th> 
+  </tr>
+  <tr>
+    <td>LMS</td>
+    <td>[http://localhost:18000/](http://localhost:18000/)</td>
+  </tr>
+  <tr>
+    <td>Studio/CMS</td>
+    <td>[http://localhost:18010/](http://localhost:18010/)</td>
+  </tr>
+  <tr>
+    <td>Credentials</td>
+    <td>[http://localhost:18150/api/v2/](http://localhost:18150/api/v2/)</td>
+  </tr>
+  <tr>
+    <td>Catalog/Discovery</td>
+    <td>[http://localhost:18381/api-docs/](http://localhost:18381/api-docs/)</td>
+  </tr>
+  <tr>
+    <td>E-Commerce/Otto</td>
+    <td>[http://localhost:18130/dashboard/](http://localhost:18130/dashboard/)</td>
+  </tr>
+  <tr>
+    <td>Notes/edx-notes-api</td>
+    <td>[http://localhost:18120/api/v1/](http://localhost:18120/api/v1/)</td>
+  </tr>
+  <tr>
+    <td>Registrar</td>
+    <td>[http://localhost:18734/api-docs/](http://localhost:18734/api-docs/)</td>
+  </tr>
+</table>
+
+## Microfrontend URLs
+
+Each microfrontend is accessible at ``localhost`` on a specific port. The table below
+provides links to each microfrontend.
+
+<table>
+  <tr>
+    <th>Service</th>
+    <th>URL</th> 
+  </tr>
+  <tr>
+    <td>Gradebook</td>
+    <td>[http://localhost:1994/](http://localhost:1994/)</td>
+  </tr>
+  <tr>
+    <td>Program Manager</td>
+    <td>[http://localhost:1976/](http://localhost:1976/)</td>
+  </tr>
+</table>
