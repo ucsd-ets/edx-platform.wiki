@@ -9,6 +9,16 @@ Docker Edge should work as well.
 
 For downloading Docker 17.06+ CE you must follow this [link](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1)
 
+To verify the docker installation run the following command
+
+```
+$ docker version
+```
+
+This command must be run without any permission denied errors.
+
+If you get some issues, follow the steps given in [Manage Docker as a non-root user](https://docs.docker.com/install/linux/linux-postinstall/) section.
+
 ---
 
 To run the Open edX devstack on your local machine please follow the instructions.
@@ -90,7 +100,7 @@ $ docker load < image1.tar
 ```
 
 >Run this command for all of the images one by one.
-> After loading the images succesfully run the following commands in "devstack" directory:
+> After loading the images successfully run the following commands in "devstack" directory:
 ```
 $ make pull
 $ make dev.provision
