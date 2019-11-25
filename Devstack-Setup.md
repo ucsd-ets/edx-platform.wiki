@@ -51,7 +51,7 @@ Once all the repositories are cloned, navigate to `edx-platform` repo and set it
 $ cd ~/arbisoft/ucsd/edx/edx-platform
 $ git remote set-url origin git@github.com:ucsd-ets/edx-platform.git
 $ git fetch origin
-$ git reset --hard origin/master
+$ git reset --hard open-release/ironwood.master
 ```
 Run the following commands and verify their output. It should match the one listed.
 ```
