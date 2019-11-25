@@ -182,31 +182,31 @@ meant to be user-facing, the "homepage" may be the API root.
   </tr>
   <tr>
     <td>LMS</td>
-    <td>[http://localhost:18000/](http://localhost:18000/)</td>
+    <td>http://localhost:18000/</td>
   </tr>
   <tr>
     <td>Studio/CMS</td>
-    <td>[http://localhost:18010/](http://localhost:18010/)</td>
+    <td>http://localhost:18010/</td>
   </tr>
   <tr>
     <td>Credentials</td>
-    <td>[http://localhost:18150/api/v2/](http://localhost:18150/api/v2/)</td>
+    <td>http://localhost:18150/api/v2/</td>
   </tr>
   <tr>
     <td>Catalog/Discovery</td>
-    <td>[http://localhost:18381/api-docs/](http://localhost:18381/api-docs/)</td>
+    <td>http://localhost:18381/api-docs/</td>
   </tr>
   <tr>
     <td>E-Commerce/Otto</td>
-    <td>[http://localhost:18130/dashboard/](http://localhost:18130/dashboard/)</td>
+    <td>http://localhost:18130/dashboard/</td>
   </tr>
   <tr>
     <td>Notes/edx-notes-api</td>
-    <td>[http://localhost:18120/api/v1/](http://localhost:18120/api/v1/)</td>
+    <td>http://localhost:18120/api/v1/</td>
   </tr>
   <tr>
     <td>Registrar</td>
-    <td>[http://localhost:18734/api-docs/](http://localhost:18734/api-docs/)</td>
+    <td>http://localhost:18734/api-docs/</td>
   </tr>
 </table>
 
@@ -222,10 +222,10 @@ provides links to each microfrontend.
   </tr>
   <tr>
     <td>Gradebook</td>
-    <td>[http://localhost:1994/](http://localhost:1994/)</td>
+    <td>http://localhost:1994/</td>
   </tr>
   <tr>
     <td>Program Manager</td>
-    <td>[http://localhost:1976/](http://localhost:1976/)</td>
+    <td>http://localhost:1976/</td>
   </tr>
 </table>
