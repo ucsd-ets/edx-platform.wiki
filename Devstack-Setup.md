@@ -60,8 +60,8 @@ origin	git@github.com:ucsd-ets/edx-platform.git (fetch)
 origin	git@github.com:ucsd-ets/edx-platform.git (push)
 
 $ git status
-On branch master
-Your branch is up to date with 'origin/master'.
+On branch open-release/ironwood.master
+Your branch is up to date with 'origin/open-release/ironwood.master'.
 
 nothing to commit, working tree clean
 ```
