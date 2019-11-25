@@ -128,7 +128,7 @@ $ make dev.up
 
 If you want to get rid of `export OPENEDX_RELEASE=ironwood.master` command, you can just add it in `.bashrc`
 ```
-$ sudo echo 'export OPENEDX_RELEASE=ironwood.master' >> ~/.bashrc
+$ echo 'export OPENEDX_RELEASE=ironwood.master' >> ~/.bashrc
 $ source ~/.bashrc
 ```
 Now you will have to run only `make dev.up` command.
