@@ -175,57 +175,24 @@ Each service is accessible at ``localhost`` on a specific port. The table below
 provides links to the homepage of each service. Since some services are not
 meant to be user-facing, the "homepage" may be the API root.
 
-<table>
-  <tr>
-    <th>Service</th>
-    <th>URL</th> 
-  </tr>
-  <tr>
-    <td>LMS</td>
-    <td>http://localhost:18000/</td>
-  </tr>
-  <tr>
-    <td>Studio/CMS</td>
-    <td>http://localhost:18010/</td>
-  </tr>
-  <tr>
-    <td>Credentials</td>
-    <td>http://localhost:18150/api/v2/</td>
-  </tr>
-  <tr>
-    <td>Catalog/Discovery</td>
-    <td>http://localhost:18381/api-docs/</td>
-  </tr>
-  <tr>
-    <td>E-Commerce/Otto</td>
-    <td>http://localhost:18130/dashboard/</td>
-  </tr>
-  <tr>
-    <td>Notes/edx-notes-api</td>
-    <td>http://localhost:18120/api/v1/</td>
-  </tr>
-  <tr>
-    <td>Registrar</td>
-    <td>http://localhost:18734/api-docs/</td>
-  </tr>
-</table>
+
+
+| Service | URL |
+| --- | --- |
+| LMS | http://localhost:18000/ |
+| Studio/CMS          | [http://localhost:18010/](http://localhost:18010/)             |
+| Credentials         | [http://localhost:18150/api/v2/](http://localhost:18150/api/v2/)      |
+| Catalog/Discovery   | [http://localhost:18381/api-docs/](http://localhost:18381/api-docs/)    |
+| E-Commerce/Otto     | [http://localhost:18130/dashboard/](http://localhost:18130/dashboard/)   |
+| Notes/edx-notes-api | [http://localhost:18120/api/v1/](http://localhost:18120/api/v1/)      |
+| Registrar           | [http://localhost:18734/api-docs/](http://localhost:18734/api-docs/)    |
 
 ## Microfrontend URLs
 
 Each microfrontend is accessible at ``localhost`` on a specific port. The table below
 provides links to each microfrontend.
 
-<table>
-  <tr>
-    <th>Service</th>
-    <th>URL</th> 
-  </tr>
-  <tr>
-    <td>Gradebook</td>
-    <td>http://localhost:1994/</td>
-  </tr>
-  <tr>
-    <td>Program Manager</td>
-    <td>http://localhost:1976/</td>
-  </tr>
-</table>
+| Service | URL |
+| --- | --- |
+| Gradebook | [http://localhost:1994/](http://localhost:1994/) |
+| Program Manager | [http://localhost:1976/](http://localhost:1976/) |
