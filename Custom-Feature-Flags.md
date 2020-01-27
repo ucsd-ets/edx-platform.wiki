@@ -1,4 +1,4 @@
-## Custom Feature Flags:
+### Custom Feature Flags:
 
 * **ENABLE_EMAIL_INSTEAD_ZENDESK:**
   Use this flag to switch between zendesk ticket or support email.
@@ -10,7 +10,7 @@
 * **AUTOMATIC_PERMANENT_ACCOUNT_VERIFICATION:**
 
 
-## Custom Enviroment Variables:
+### Custom Enviroment Variables:
 
 * **SUPPORT_DESK_EMAILS:**
   List of emails to receive support notification from the edx-platform side.
