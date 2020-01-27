@@ -20,12 +20,20 @@ The default value of the flag is True to send support email notifications. Anyon
 
 * **AUTOMATIC_PERMANENT_ACCOUNT_VERIFICATION:**
  
-  This flag can be used to automate the identity verification process. It will create permanent verification for all new users.
+  This flag can be used to automate the identity verification process. It will create permanent verification for all users that will register after enabling this flag. 
+To verify all existing users following command can be used:
 
+```
+$ make lms-shell
+$ ./manage.py verify_all_users
+```
+ 
 ### Enviroment Variables:
 
 * **SUPPORT_DESK_EMAILS:**
   List of emails to receive support notification.
 
+### Commands
 
-
+* **verify_all_users:**
+  This command can be used to verify all existing users.
