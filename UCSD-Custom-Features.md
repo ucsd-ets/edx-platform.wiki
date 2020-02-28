@@ -36,4 +36,4 @@ $ ./manage.py verify_all_users
 ### Commands
 
 * **verify_all_users:**
-  This command can be used to verify all existing users.
+  This command can be used to verify all existing users (automate identity verification process).
