@@ -22,7 +22,7 @@ This wiki contains the additional information about the following topics:
 
 Following are the contributors of this project:
 
-* [Aroosha Arif](https://github.com/arooshaarif)
+* [Tehreem Sadat](https://github.com/tehreem-sadat)
 
 * [Muhammad Arslan](https://github.com/arslanhashmi)
 
@@ -36,10 +36,11 @@ Following are the contributors of this project:
 
 * [Muhammad Umar Khan](https://github.com/mumarkhan999)
 
+* [Muhammad Zeeshan](https://github.com/zee-pk)
+
 * [Saad Ali](https://github.com/NIXKnight)
 
-* [Tehreem Sadat](https://github.com/tehreem-sadat)
+* [Aroosha Arif](https://github.com/arooshaarif)
 
-* [Muhammad Zeeshan](https://github.com/zee-pk)
 
 
