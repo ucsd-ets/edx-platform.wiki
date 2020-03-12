@@ -1,4 +1,4 @@
-## Automation of Identity verification Process
+## Automation of Identity Verification Process
 
 
 * **AUTOMATIC_PERMANENT_ACCOUNT_VERIFICATION:**
