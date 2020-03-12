@@ -85,29 +85,6 @@ $ make pull
 $ make dev.provision
 ```
 
-**Note:** Most of these commands will consume significant time and will download a lot of stuff before running. But if you want to save your time you can take the docker images from our temp folder named as `UCSD`. For doing this you must follow section `Load Docker Images` and skip this section `Downloading Docker Images`.
-
-### Load Docker Images (Optional)
----
->Follow this step if and only if you want to take images from temp folder and if you haven't follow the above section `Downloading Docker Images`
-
->Go to the arbisoft temp folder by mounting `smb://172.16.10.6/temp/` as a network folder in your ubuntu after mounting successfully go to the `UCSD` folder here you will find 9 different images files in `.tar` format just copy these files into your system.
-
->Once you successfully copied these files go to the folder where your copied this files and run the following command:
-
-```
-$ docker load < image1.tar
-```
-
->Run this command for all of the images one by one.
-> After loading the images successfully run the following commands in "devstack" directory:
-```
-$ make pull
-$ make dev.provision
-```
----
-
-
 Once all are complete, run the following command to start Open edX
 
 ```
