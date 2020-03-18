@@ -4,8 +4,8 @@ This wiki contains the additional information about the following topics:
 * [Devstack Setup](https://github.com/ucsd-ets/edx-platform/wiki/Devstack-Setup)
 > Explains how to setup devstack locally on your system. It also briefs different ways to setup locally.
 
-* [Caliper app configuration](https://github.com/ucsd-ets/openedx-caliper-tracking)
-> Guides how to enable caliper_traking app in openedx.
+* [Caliper app configuration](https://github.com/ucsd-ets/openedx-caliper-tracking/blob/master/README.rst)
+> Guides how to enable and install caliper_traking app in openedx.
 
 * [Support Notifications](https://github.com/ucsd-ets/edx-platform/wiki/Support-Notifications)
 > To switch between zendesk ticket creation and email for the support notification.
