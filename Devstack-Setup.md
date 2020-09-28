@@ -44,6 +44,8 @@ $ cd edx
 Now clone the git repo for edx devstack
 ```
 $ git clone https://github.com/edx/devstack.git
+
+**note that juniper version is now master and ironwood is now at https://github.com/edx/devstack/blob/open-release/ironwood.master/README.rst**
 ```
 
 Navigate into the devstack folder and run the following commands
