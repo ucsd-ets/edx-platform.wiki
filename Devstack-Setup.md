@@ -32,7 +32,7 @@ $ cd arbisoft
 ```
 Create the project virtualenv and activate it
 ```
-$ virtualenv -p python2 ucsd
+$ virtualenv -p python2 ucsd (3/30/2021: python3 -m virtualenv -p python3 ucsd)
 $ cd ucsd
 $ source bin/activate
 ```
