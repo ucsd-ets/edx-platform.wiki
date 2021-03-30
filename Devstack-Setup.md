@@ -58,7 +58,7 @@ $ export OPENEDX_RELEASE=ironwood.master
 $ make requirements
 $ make dev.clone
 ```
-Once all the repositories are cloned, navigate to `edx-platform` repo and set its remote to `ucsd-etc/edx-platform`
+Once all the repositories are cloned, navigate to `edx-platform` repo and set its remote to `ucsd-ets/edx-platform`
 ```
 $ cd ~/arbisoft/ucsd/edx/edx-platform
 $ git remote set-url origin https://github.com/ucsd-ets/edx-platform.git
